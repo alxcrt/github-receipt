@@ -11,7 +11,7 @@
   "dependencies": {
     "html-to-image": "^1.11.13",
     "jsbarcode": "^3.12.3",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-qr-code": "^2.2.0"
@@ -21,7 +21,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.4.6",
+    "eslint-config-next": "^16.5.3",
     "postcss": "^8.5.32",
     "tailwindcss": "^3",
     "typescript": "~6.0.3"
