@@ -14,8 +14,17 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Github Receipt",
-  description: "Print your Github receipt",
+  metadataBase: new URL("https://receipt.alexcretu.com/"),
+  title: "GitHub Receipt, your profile as a store receipt",
+  description:
+    "Your GitHub profile, printed like a store receipt. Type a username and download it.",
+  authors: [{ name: "Alex Cretu", url: "https://alexcretu.com" }],
+  openGraph: {
+    type: "website",
+    siteName: "GitHub Receipt",
+    images: [{ url: "/og.jpg", width: 1280, height: 720 }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
