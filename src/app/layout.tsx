@@ -28,8 +28,7 @@ export default function RootLayout({
       <head>
         <script
           defer
-          data-domain="receipt.alexcretu.com"
-          src="https://plausible.alexcretu.com/js/script.js"
+          src="https://rybbit.alexcretu.com/api/script.js?siteId=ca2ef94bfffb"
         ></script>
       </head>
       <body
