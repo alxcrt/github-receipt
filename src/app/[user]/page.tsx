@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import React from "react";
 
@@ -11,6 +12,16 @@ import Receipt from "../components/Receipt";
 
 interface GithubReceiptProps {
   params: Promise<{ user: string }>;
+}
+
+export async function generateMetadata({
+  params,
+}: GithubReceiptProps): Promise<Metadata> {
+  const { user } = await params;
+  return {
+    title: `The GitHub receipt of ${user}`,
+    alternates: { canonical: `/${user}` },
+  };
 }
 
 export default async function GithubReceipt({ params }: GithubReceiptProps) {

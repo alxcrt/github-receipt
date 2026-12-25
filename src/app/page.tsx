@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import React from "react";
 
@@ -8,11 +9,35 @@ import receipt from "../../public/empty-receipt.png";
 import topPrinter from "../../public/printer/top-printer.png";
 import Search from "./components/Search";
 
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: "GitHub Receipt",
+  url: "https://receipt.alexcretu.com/",
+  description: "Your GitHub profile, printed like a store receipt. Type a username and download it.",
+  image: "https://receipt.alexcretu.com/og.jpg",
+  datePublished: "2024-11-18",
+  applicationCategory: "DeveloperApplication",
+  operatingSystem: "Any",
+  author: {
+    "@type": "Person",
+    "@id": "https://alexcretu.com/#person",
+    name: "Alex Cretu",
+    url: "https://alexcretu.com"
+  }
+};
+
 // key frame for moving the receipt
 
 export default async function Home() {
   return (
     <div className="flex flex-col items-center justify-start min-h-screen overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="relative w-[800px] h-[800px] scale-[0.5] md:scale-[0.6] lg:scale-[0.7] xl:scale-[0.8] 2xl:scale-[1] origin-top">
         <Image
           // width={800}
